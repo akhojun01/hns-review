@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30 09:52:05 KST",
+  "updatedAt": "2026-11-30 15:04:06 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23173,
+  "totalCount": 23178,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7901955,
+          "rating": 4.790164,
           "minDownloads": 10000000,
-          "ratingCount": 598089,
+          "ratingCount": 598134,
           "updatedOn": "2026-11-23"
         },
         "iOS": {
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.799086,
+          "rating": 4.799062,
           "minDownloads": 10000000,
-          "ratingCount": 340866,
+          "ratingCount": 340872,
           "updatedOn": "2026-11-26"
         },
         "iOS": {
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6851435,
+          "rating": 4.6853023,
           "minDownloads": 10000000,
-          "ratingCount": 99754,
+          "ratingCount": 99769,
           "updatedOn": "2026-10-26"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.744924,
+          "rating": 4.7449055,
           "minDownloads": 10000000,
-          "ratingCount": 257473,
+          "ratingCount": 257479,
           "updatedOn": "2026-09-29"
         },
         "iOS": {
@@ -128,9 +128,9 @@
       "storeListings": {
         "Android": {
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
-          "rating": 4.461023,
+          "rating": 4.461097,
           "minDownloads": 10000000,
-          "ratingCount": 95743,
+          "ratingCount": 95744,
           "updatedOn": "2026-11-18"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.756431,
+          "rating": 4.756499,
           "minDownloads": 10000000,
-          "ratingCount": 285904,
+          "ratingCount": 285920,
           "updatedOn": "2026-11-16"
         },
         "iOS": {
@@ -202,6 +202,54 @@
   ],
   "reviews": [
     {
+      "id": 192571365790556,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "김종구",
+      "date": "2026-11-29",
+      "version": "9.3.52",
+      "content": "제품이 너무 좋아서 와이프 선물로 주문했어요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 170363301006246,
+      "appId": 4,
+      "os": "Android",
+      "rating": 5,
+      "author": "김수남",
+      "date": "2026-11-29",
+      "version": "4.1.9",
+      "content": "품질이 좋으며 세탁이용의하며 부담감없다 앱정보로인해 빠르게 신청할수 있다~~^^",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 142171111815856,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "수선화",
+      "date": "2026-11-29",
+      "version": "5.10.2",
+      "content": "지난번 구매해 써보고 재 주문 합니다 늘 써야 하는데 냄새도 나지 않아 좋습니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 127805769302454,
+      "appId": 1,
+      "os": "Android",
+      "rating": 3,
+      "author": "최은수",
+      "date": "2026-11-29",
+      "version": "9.3.52",
+      "content": "좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 89061035187956,
       "appId": 3,
       "os": "Android",
@@ -210,6 +258,18 @@
       "date": "2026-11-29",
       "version": "7.1.7",
       "content": "품질좋고 가격저렴한 상품 많이 소개해주셔서 항상감사합니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 66803751690883,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "송명화",
+      "date": "2026-11-29",
+      "version": "9.3.52",
+      "content": "건조피부에 짱 좋아요",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -278282,7 +278342,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10216,
+      "count": 10219,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -278342,7 +278402,7 @@
     {
       "appId": 4,
       "os": "Android",
-      "count": 2658,
+      "count": 2659,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-04",
       "backfillEnd": "cutoff",
@@ -278382,7 +278442,7 @@
     {
       "appId": 6,
       "os": "Android",
-      "count": 3247,
+      "count": 3248,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
