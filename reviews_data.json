@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30 15:04:06 KST",
+  "updatedAt": "2026-11-30 19:11:59 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23178,
+  "totalCount": 23179,
   "apps": [
     {
       "id": 1,
@@ -16,16 +16,16 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.790164,
+          "rating": 4.7903,
           "minDownloads": 10000000,
-          "ratingCount": 598134,
+          "ratingCount": 598163,
           "updatedOn": "2026-11-23"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 190188,
+          "ratingCount": 190196,
           "ratingCountLabel": "19만개의 평가",
           "updatedOn": "2026-11-26"
         }
@@ -44,16 +44,16 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.799062,
+          "rating": 4.7991114,
           "minDownloads": 10000000,
-          "ratingCount": 340872,
+          "ratingCount": 340883,
           "updatedOn": "2026-11-26"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 87910,
+          "ratingCount": 87914,
           "ratingCountLabel": "8.8만개의 평가",
           "updatedOn": "2026-11-17"
         }
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6853023,
+          "rating": 4.68511,
           "minDownloads": 10000000,
-          "ratingCount": 99769,
+          "ratingCount": 99796,
           "updatedOn": "2026-10-26"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 21134,
+          "ratingCount": 21141,
           "ratingCountLabel": "2.1만개의 평가",
           "updatedOn": "2026-10-29"
         }
@@ -100,16 +100,16 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7449055,
+          "rating": 4.744956,
           "minDownloads": 10000000,
-          "ratingCount": 257479,
+          "ratingCount": 257485,
           "updatedOn": "2026-09-29"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101635,
+          "ratingCount": 101637,
           "ratingCountLabel": "10만개의 평가",
           "updatedOn": "2026-10-01"
         }
@@ -130,7 +130,7 @@
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
           "rating": 4.461097,
           "minDownloads": 10000000,
-          "ratingCount": 95744,
+          "ratingCount": 95742,
           "updatedOn": "2026-11-18"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.756499,
+          "rating": 4.7564726,
           "minDownloads": 10000000,
-          "ratingCount": 285920,
+          "ratingCount": 285953,
           "updatedOn": "2026-11-16"
         },
         "iOS": {
@@ -186,7 +186,7 @@
           "title": "공영쇼핑 - 공영홈쇼핑",
           "rating": 3.9765534,
           "minDownloads": 5000000,
-          "ratingCount": 9077,
+          "ratingCount": 9076,
           "updatedOn": "2026-09-22"
         },
         "iOS": {
@@ -201,6 +201,18 @@
     }
   ],
   "reviews": [
+    {
+      "id": 219793090546841,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "차순옥",
+      "date": "2026-11-29",
+      "version": "5.10.2",
+      "content": "넘~예쁘네요 ㅎㅎ",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
     {
       "id": 192571365790556,
       "appId": 1,
@@ -278442,7 +278454,7 @@
     {
       "appId": 6,
       "os": "Android",
-      "count": 3248,
+      "count": 3249,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
