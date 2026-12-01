@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01 10:16:07 KST",
+  "updatedAt": "2026-12-01 16:07:00 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23193,
+  "totalCount": 23196,
   "apps": [
     {
       "id": 1,
@@ -16,17 +16,17 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7903204,
+          "rating": 4.790224,
           "minDownloads": 10000000,
-          "ratingCount": 598238,
+          "ratingCount": 598236,
           "updatedOn": "2026-11-23"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
-          "rating": 4.79704,
-          "ratingCount": 190220,
-          "ratingCountLabel": "",
+          "rating": 4.8,
+          "ratingCount": 190232,
+          "ratingCountLabel": "19만개의 평가",
           "updatedOn": "2026-11-26"
         }
       }
@@ -44,16 +44,16 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.799173,
+          "rating": 4.799184,
           "minDownloads": 10000000,
-          "ratingCount": 340894,
+          "ratingCount": 340903,
           "updatedOn": "2026-11-26"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 87918,
+          "ratingCount": 87922,
           "ratingCountLabel": "8.8만개의 평가",
           "updatedOn": "2026-11-17"
         }
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6860113,
+          "rating": 4.6860204,
           "minDownloads": 10000000,
-          "ratingCount": 99841,
+          "ratingCount": 99854,
           "updatedOn": "2026-10-26"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 21159,
+          "ratingCount": 21170,
           "ratingCountLabel": "2.1만개의 평가",
           "updatedOn": "2026-10-29"
         }
@@ -100,16 +100,16 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7448688,
+          "rating": 4.7448397,
           "minDownloads": 10000000,
-          "ratingCount": 257495,
+          "ratingCount": 257500,
           "updatedOn": "2026-11-30"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101641,
+          "ratingCount": 101642,
           "ratingCountLabel": "10만개의 평가",
           "updatedOn": "2026-12-01"
         }
@@ -128,17 +128,17 @@
       "storeListings": {
         "Android": {
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
-          "rating": 4.46117,
+          "rating": 4.461097,
           "minDownloads": 10000000,
-          "ratingCount": 95740,
+          "ratingCount": 95738,
           "updatedOn": "2026-11-18"
         },
         "iOS": {
           "title": "홈앤쇼핑",
           "subtitle": "깐깐함이 찾은 정답, 홈앤쇼핑",
-          "rating": 4.3137,
+          "rating": 4.3,
           "ratingCount": 2665,
-          "ratingCountLabel": "",
+          "ratingCountLabel": "2.7천개의 평가",
           "updatedOn": "2026-11-19"
         }
       }
@@ -156,16 +156,16 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7565813,
+          "rating": 4.7565823,
           "minDownloads": 10000000,
-          "ratingCount": 285986,
+          "ratingCount": 285982,
           "updatedOn": "2026-11-16"
         },
         "iOS": {
           "title": "NS홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.7,
-          "ratingCount": 67151,
+          "ratingCount": 67157,
           "ratingCountLabel": "6.7만개의 평가",
           "updatedOn": "2026-11-16"
         }
@@ -192,15 +192,27 @@
         "iOS": {
           "title": "공영쇼핑 - 공영홈쇼핑",
           "subtitle": "쇼핑",
-          "rating": 4.32692,
-          "ratingCount": 1872,
-          "ratingCountLabel": "",
+          "rating": 4.3,
+          "ratingCount": 1873,
+          "ratingCountLabel": "1.9천개의 평가",
           "updatedOn": "2026-11-09"
         }
       }
     }
   ],
   "reviews": [
+    {
+      "id": 258359214852712,
+      "appId": 1,
+      "os": "Android",
+      "rating": 2,
+      "author": "양승아",
+      "date": "2026-11-30",
+      "version": "-",
+      "content": "GSpay 가입하려니 null이라는 오류창이 떠서 가입도 못하고 로그인은 계속 풀리고... 앱의 인터페이스나 디자인은 보기좋지만 알맹이는 영 별로인가 보네요 그리고 어플 끄기 전 뒤로가기 두번 이건 기본아닌가요? 휙휙 나가져서 놀랐어요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
     {
       "id": 215468822066389,
       "appId": 4,
@@ -212,6 +224,18 @@
       "content": "메디필 많이기다렸습니다 얼굴에 바르면피부톤이환해지고촉촉해요 앰풀메디필만 발라요",
       "devReply": "",
       "teamStatus": "미확인"
+    },
+    {
+      "id": 158519563596353,
+      "appId": 7,
+      "os": "Android",
+      "rating": 5,
+      "author": "Jeong Hwan PARK",
+      "date": "2026-11-30",
+      "version": "2.3.12",
+      "content": "언제나 빠른 엡데이트로 불편함이 없는 앱!!",
+      "devReply": "안녕하세요. 고객님 공영쇼핑 담당자입니다. 소중한 고객님의 의견이 힘이되어 더 나아가는 공영쇼핑이 되겠습니다 . 앞으로도 많은 이용부탁드립니다.감사합니다.",
+      "teamStatus": "답변완료"
     },
     {
       "id": 121398678006570,
@@ -390,6 +414,18 @@
       "date": "2026-11-29",
       "version": "9.3.52",
       "content": "무조건 믿고 구매 합니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 143823484918063,
+      "appId": 7,
+      "os": "iOS",
+      "rating": 4,
+      "author": "bisgm",
+      "date": "2026-11-29",
+      "version": "2.2.10",
+      "content": "[편리한 앱] 식품을 믿고 살 수 있는 쇼핑몰이여서 자주 이용합니다. 다양한 이벤트도 많아서 추천합니다.",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -278522,7 +278558,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10227,
+      "count": 10228,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -278642,7 +278678,7 @@
     {
       "appId": 7,
       "os": "Android",
-      "count": 119,
+      "count": 120,
       "earliestDate": "2025-01-10",
       "backfillOldestSeen": "2024-02-28",
       "backfillEnd": "cutoff",
@@ -278652,7 +278688,7 @@
     {
       "appId": 7,
       "os": "iOS",
-      "count": 21,
+      "count": 22,
       "earliestDate": "2025-05-13",
       "backfillOldestSeen": "2022-02-07",
       "backfillEnd": "cutoff",
