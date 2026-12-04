@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04 10:58:30 KST",
+  "updatedAt": "2026-12-04 14:53:44 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23267,
+  "totalCount": 23269,
   "apps": [
     {
       "id": 1,
@@ -16,18 +16,18 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7904615,
+          "rating": 4.790437,
           "minDownloads": 10000000,
-          "ratingCount": 598615,
-          "updatedOn": "2026-11-23"
+          "ratingCount": 598637,
+          "updatedOn": "2026-12-03"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 190307,
+          "ratingCount": 190328,
           "ratingCountLabel": "19만개의 평가",
-          "updatedOn": "2026-11-26"
+          "updatedOn": "2026-12-04"
         }
       }
     },
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7992177,
+          "rating": 4.7987604,
           "minDownloads": 10000000,
-          "ratingCount": 341027,
+          "ratingCount": 341031,
           "updatedOn": "2026-11-26"
         },
         "iOS": {
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6875563,
+          "rating": 4.6878724,
           "minDownloads": 10000000,
-          "ratingCount": 100184,
+          "ratingCount": 100209,
           "updatedOn": "2026-10-26"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.744803,
+          "rating": 4.7448845,
           "minDownloads": 10000000,
-          "ratingCount": 257588,
+          "ratingCount": 257596,
           "updatedOn": "2026-11-30"
         },
         "iOS": {
@@ -128,9 +128,9 @@
       "storeListings": {
         "Android": {
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
-          "rating": 4.460771,
+          "rating": 4.4608445,
           "minDownloads": 10000000,
-          "ratingCount": 95724,
+          "ratingCount": 95725,
           "updatedOn": "2026-12-02"
         },
         "iOS": {
@@ -156,16 +156,16 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7559295,
+          "rating": 4.7559547,
           "minDownloads": 10000000,
-          "ratingCount": 286217,
+          "ratingCount": 286224,
           "updatedOn": "2026-11-16"
         },
         "iOS": {
           "title": "NS홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.7,
-          "ratingCount": 67211,
+          "ratingCount": 67219,
           "ratingCountLabel": "6.7만개의 평가",
           "updatedOn": "2026-11-16"
         }
@@ -226,6 +226,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 135549234334297,
+      "appId": 5,
+      "os": "Android",
+      "rating": 5,
+      "author": "김현자",
+      "date": "2026-12-03",
+      "version": "3.9.14",
+      "content": "민감성피부 요즘처럼 건조하신분들께 추천합니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 51726906758587,
       "appId": 3,
       "os": "Android",
@@ -234,6 +246,18 @@
       "date": "2026-12-03",
       "version": "7.1.7",
       "content": "너무좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 28009465424882,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "이용민",
+      "date": "2026-12-03",
+      "version": "5.10.2",
+      "content": "딸아이를 혼자 키우고 있는 아빠입니다 잘 먹을께요 면역력에 좋다고 들었습니다",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -279425,7 +279449,7 @@
       "backfillOldestSeen": "2025-10-11",
       "backfillEnd": "page_limit",
       "lastSuccess": "2026-12-04",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 2,
@@ -279445,7 +279469,7 @@
       "backfillOldestSeen": "2024-08-19",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-04",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 3,
@@ -279465,7 +279489,7 @@
       "backfillOldestSeen": "2024-08-31",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-04",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 4,
@@ -279490,7 +279514,7 @@
     {
       "appId": 5,
       "os": "Android",
-      "count": 247,
+      "count": 248,
       "earliestDate": "2025-01-03",
       "backfillOldestSeen": "2024-06-19",
       "backfillEnd": "cutoff",
@@ -279505,12 +279529,12 @@
       "backfillOldestSeen": "2022-06-10",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-04",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 6,
       "os": "Android",
-      "count": 3261,
+      "count": 3262,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
@@ -279525,7 +279549,7 @@
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-04",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 7,
@@ -279545,8 +279569,15 @@
       "backfillOldestSeen": "2022-02-07",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-04",
-      "status": "cutoff"
+      "status": "failed"
     }
   ],
-  "errors": []
+  "errors": [
+    "GS홈쇼핑 iOS",
+    "CJ온스타일 iOS",
+    "현대홈쇼핑 iOS",
+    "홈앤쇼핑 iOS",
+    "NS홈쇼핑 iOS",
+    "공영홈쇼핑 iOS"
+  ]
 }
