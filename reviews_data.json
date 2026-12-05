@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-05 10:00:44 KST",
+  "updatedAt": "2026-12-05 14:53:35 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23285,
+  "totalCount": 23289,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.790586,
+          "rating": 4.790539,
           "minDownloads": 10000000,
-          "ratingCount": 598720,
+          "ratingCount": 598737,
           "updatedOn": "2026-12-03"
         },
         "iOS": {
@@ -44,18 +44,18 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7988286,
+          "rating": 4.798847,
           "minDownloads": 10000000,
-          "ratingCount": 341044,
+          "ratingCount": 341052,
           "updatedOn": "2026-11-26"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 87963,
+          "ratingCount": 87957,
           "ratingCountLabel": "8.8만개의 평가",
-          "updatedOn": "2026-12-04"
+          "updatedOn": "2026-11-17"
         }
       }
     },
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6874094,
+          "rating": 4.6878104,
           "minDownloads": 10000000,
-          "ratingCount": 100275,
+          "ratingCount": 100296,
           "updatedOn": "2026-10-26"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 21305,
+          "ratingCount": 21267,
           "ratingCountLabel": "2.1만개의 평가",
           "updatedOn": "2026-10-29"
         }
@@ -100,16 +100,16 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.745008,
+          "rating": 4.7450404,
           "minDownloads": 10000000,
-          "ratingCount": 257615,
+          "ratingCount": 257626,
           "updatedOn": "2026-11-30"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101665,
+          "ratingCount": 101670,
           "ratingCountLabel": "10만개의 평가",
           "updatedOn": "2026-12-01"
         }
@@ -128,9 +128,9 @@
       "storeListings": {
         "Android": {
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
-          "rating": 4.460992,
+          "rating": 4.4609184,
           "minDownloads": 10000000,
-          "ratingCount": 95706,
+          "ratingCount": 95705,
           "updatedOn": "2026-12-02"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.756032,
+          "rating": 4.7561107,
           "minDownloads": 10000000,
-          "ratingCount": 286281,
+          "ratingCount": 286290,
           "updatedOn": "2026-11-16"
         },
         "iOS": {
@@ -214,6 +214,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 259529961917683,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "홍성아",
+      "date": "2026-12-04",
+      "version": "9.3.52",
+      "content": "구매하기 간편해요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 202224829850093,
       "appId": 6,
       "os": "Android",
@@ -222,6 +234,42 @@
       "date": "2026-12-04",
       "version": "5.10.2",
       "content": "좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 54264047864709,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "강복임",
+      "date": "2026-12-04",
+      "version": "5.10.2",
+      "content": "매번 재구매 해서 쓰고 있습니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 19590629153881,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "임남순",
+      "date": "2026-12-04",
+      "version": "9.3.52",
+      "content": "최고의 1ㅂ앰풀 감사합니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 16214369641520,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "이서연",
+      "date": "2026-12-04",
+      "version": "9.3.52",
+      "content": "50대중반여성 곱게 나이들고싶어주문합니다. 자기관리 중요하니까요.",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -279626,7 +279674,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10250,
+      "count": 10253,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -279726,7 +279774,7 @@
     {
       "appId": 6,
       "os": "Android",
-      "count": 3264,
+      "count": 3265,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
