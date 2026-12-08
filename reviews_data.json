@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08 14:54:27 KST",
+  "updatedAt": "2026-12-08 19:00:27 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23377,
+  "totalCount": 23381,
   "apps": [
     {
       "id": 1,
@@ -16,18 +16,18 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.790314,
+          "rating": 4.7903905,
           "minDownloads": 10000000,
-          "ratingCount": 599260,
+          "ratingCount": 599287,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 190468,
+          "ratingCount": 190490,
           "ratingCountLabel": "19만개의 평가",
-          "updatedOn": "2026-12-04"
+          "updatedOn": "2026-12-08"
         }
       }
     },
@@ -44,16 +44,16 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7989407,
+          "rating": 4.798947,
           "minDownloads": 10000000,
-          "ratingCount": 341158,
+          "ratingCount": 341159,
           "updatedOn": "2026-11-26"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 87993,
+          "ratingCount": 87990,
           "ratingCountLabel": "8.8만개의 평가",
           "updatedOn": "2026-12-04"
         }
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6948185,
+          "rating": 4.6939073,
           "minDownloads": 10000000,
-          "ratingCount": 100595,
+          "ratingCount": 100624,
           "updatedOn": "2026-12-04"
         },
         "iOS": {
@@ -100,16 +100,16 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.744493,
+          "rating": 4.7444057,
           "minDownloads": 10000000,
-          "ratingCount": 257718,
+          "ratingCount": 257729,
           "updatedOn": "2026-11-30"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101690,
+          "ratingCount": 101688,
           "ratingCountLabel": "10만개의 평가",
           "updatedOn": "2026-12-01"
         }
@@ -156,16 +156,16 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.756204,
+          "rating": 4.756255,
           "minDownloads": 10000000,
-          "ratingCount": 286552,
+          "ratingCount": 286565,
           "updatedOn": "2026-11-16"
         },
         "iOS": {
           "title": "NS홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.7,
-          "ratingCount": 67281,
+          "ratingCount": 67289,
           "ratingCountLabel": "6.7만개의 평가",
           "updatedOn": "2026-11-16"
         }
@@ -201,6 +201,18 @@
     }
   ],
   "reviews": [
+    {
+      "id": 279406429460057,
+      "appId": 4,
+      "os": "Android",
+      "rating": 4,
+      "author": "이종하",
+      "date": "2026-12-07",
+      "version": "4.3.7",
+      "content": "L포인트 쓰기가어려워요.",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
     {
       "id": 260938517144665,
       "appId": 1,
@@ -274,6 +286,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 134890930301259,
+      "appId": 3,
+      "os": "Android",
+      "rating": 5,
+      "author": "신용자",
+      "date": "2026-12-07",
+      "version": "7.1.7",
+      "content": "좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 130435626787230,
       "appId": 2,
       "os": "Android",
@@ -318,6 +342,30 @@
       "date": "2026-12-07",
       "version": "7.1.7",
       "content": "맛있게 잘먹었습니다 ㄲㅋㅋ",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 80167354389942,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "김계순",
+      "date": "2026-12-07",
+      "version": "9.3.52",
+      "content": "상쾌하고 입안이 깨끗해요^^",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 16519562816468,
+      "appId": 4,
+      "os": "Android",
+      "rating": 5,
+      "author": "김기수",
+      "date": "2026-12-07",
+      "version": "-",
+      "content": "말이 필요없징",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -280730,7 +280778,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10289,
+      "count": 10290,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -280770,7 +280818,7 @@
     {
       "appId": 3,
       "os": "Android",
-      "count": 3368,
+      "count": 3369,
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2024-10-27",
       "backfillEnd": "cutoff",
@@ -280790,7 +280838,7 @@
     {
       "appId": 4,
       "os": "Android",
-      "count": 2679,
+      "count": 2681,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-04",
       "backfillEnd": "cutoff",
@@ -280865,7 +280913,7 @@
       "backfillOldestSeen": "2022-02-07",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-08",
-      "status": "failed"
+      "status": "cutoff"
     }
   ],
   "errors": [
@@ -280874,7 +280922,6 @@
     "현대홈쇼핑 iOS",
     "롯데홈쇼핑 iOS",
     "홈앤쇼핑 iOS",
-    "NS홈쇼핑 iOS",
-    "공영홈쇼핑 iOS"
+    "NS홈쇼핑 iOS"
   ]
 }
