@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09 15:32:24 KST",
+  "updatedAt": "2026-12-09 19:37:54 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23397,
+  "totalCount": 23403,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7904067,
+          "rating": 4.790464,
           "minDownloads": 10000000,
-          "ratingCount": 599414,
+          "ratingCount": 599450,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
@@ -44,16 +44,16 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.799019,
+          "rating": 4.7987313,
           "minDownloads": 10000000,
-          "ratingCount": 341180,
+          "ratingCount": 341193,
           "updatedOn": "2026-11-26"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 88002,
+          "ratingCount": 87998,
           "ratingCountLabel": "8.8만개의 평가",
           "updatedOn": "2026-12-04"
         }
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6951847,
+          "rating": 4.6950555,
           "minDownloads": 10000000,
-          "ratingCount": 100692,
+          "ratingCount": 100721,
           "updatedOn": "2026-12-04"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 21387,
+          "ratingCount": 21440,
           "ratingCountLabel": "2.1만개의 평가",
           "updatedOn": "2026-10-29"
         }
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.744131,
+          "rating": 4.744133,
           "minDownloads": 10000000,
-          "ratingCount": 257748,
+          "ratingCount": 257756,
           "updatedOn": "2026-11-30"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7561736,
+          "rating": 4.7559786,
           "minDownloads": 10000000,
-          "ratingCount": 286607,
+          "ratingCount": 286629,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
@@ -167,7 +167,7 @@
           "rating": 4.7,
           "ratingCount": 67301,
           "ratingCountLabel": "6.7만개의 평가",
-          "updatedOn": "2026-11-16"
+          "updatedOn": "2026-12-09"
         }
       }
     },
@@ -226,6 +226,30 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 138035925108637,
+      "appId": 1,
+      "os": "Android",
+      "rating": 4,
+      "author": "이성심",
+      "date": "2026-12-08",
+      "version": "9.3.55",
+      "content": "저녁에 바르고 아침에 일어나 거울을 보니 참 신기했어요 진짜 팽팽해져 팔자와 메기주름이 없어졌어요 세안을 하고나니 다시 전처럼 돌아와서 아쉬움이 있었습니다 '물세안을 안한 상태로 머물고 싶다' 는 생각. 1회 사용 했는데~~ 몇회나 사용해야 효과가 눈으로 보여질까? 궁금합니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 106359046002038,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "하용희",
+      "date": "2026-12-08",
+      "version": "5.10.2",
+      "content": "최고예여",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 66002748981338,
       "appId": 3,
       "os": "Android",
@@ -250,6 +274,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 45250841404014,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "안정현",
+      "date": "2026-12-08",
+      "version": "9.3.55",
+      "content": "상품설명 굿입니다~~~^^",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 35348864674845,
       "appId": 1,
       "os": "Android",
@@ -258,6 +294,30 @@
       "date": "2026-12-08",
       "version": "9.3.52",
       "content": ",빠른 결제,좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 33838165365561,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "윤혜주",
+      "date": "2026-12-08",
+      "version": "8.4.4",
+      "content": "셀폰즈 고래 팹타이드 페이스 핏 리프팅 앰플마스크 혹시나 하고 구매했는데 정말좋아요 나이들어 피부가 늘어져 고민이었는데 정말기분이 좋아지네요 좀더사용하다보면 거울을 자주볼것 같아요 좋은제품 감사해요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 29687169500616,
+      "appId": 4,
+      "os": "Android",
+      "rating": 5,
+      "author": "차일권",
+      "date": "2026-12-08",
+      "version": "4.3.7",
+      "content": "좋아요",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -522,6 +582,18 @@
       "date": "2026-12-07",
       "version": "9.3.52",
       "content": "상쾌하고 입안이 깨끗해요^^",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 57342357238654,
+      "appId": 3,
+      "os": "iOS",
+      "rating": 5,
+      "author": "하늘빛8",
+      "date": "2026-12-07",
+      "version": "4.0.5",
+      "content": "[원래 주문해서 먹던거] 구성이 넉넉히 좋아요",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -280970,7 +281042,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10298,
+      "count": 10301,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -281020,17 +281092,17 @@
     {
       "appId": 3,
       "os": "iOS",
-      "count": 458,
+      "count": 459,
       "earliestDate": "2025-01-06",
       "backfillOldestSeen": "2024-08-31",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-09",
-      "status": "failed"
+      "status": "cutoff"
     },
     {
       "appId": 4,
       "os": "Android",
-      "count": 2683,
+      "count": 2684,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-04",
       "backfillEnd": "cutoff",
@@ -281065,12 +281137,12 @@
       "backfillOldestSeen": "2022-06-10",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-09",
-      "status": "failed"
+      "status": "cutoff"
     },
     {
       "appId": 6,
       "os": "Android",
-      "count": 3280,
+      "count": 3281,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
@@ -281085,7 +281157,7 @@
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-09",
-      "status": "failed"
+      "status": "cutoff"
     },
     {
       "appId": 7,
@@ -281111,10 +281183,7 @@
   "errors": [
     "GS홈쇼핑 iOS",
     "CJ온스타일 iOS",
-    "현대홈쇼핑 iOS",
     "롯데홈쇼핑 iOS",
-    "홈앤쇼핑 iOS",
-    "NS홈쇼핑 iOS",
     "공영홈쇼핑 iOS"
   ]
 }
