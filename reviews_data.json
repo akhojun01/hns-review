@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-13 15:57:41 KST",
+  "updatedAt": "2026-12-13 19:19:23 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23488,
+  "totalCount": 23490,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7903934,
+          "rating": 4.790285,
           "minDownloads": 10000000,
-          "ratingCount": 599976,
+          "ratingCount": 600010,
           "updatedOn": "2026-12-09"
         },
         "iOS": {
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7988005,
+          "rating": 4.798817,
           "minDownloads": 10000000,
-          "ratingCount": 341361,
+          "ratingCount": 341371,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6970735,
+          "rating": 4.697617,
           "minDownloads": 10000000,
-          "ratingCount": 101194,
+          "ratingCount": 101220,
           "updatedOn": "2026-12-04"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7450786,
+          "rating": 4.7451596,
           "minDownloads": 10000000,
-          "ratingCount": 257889,
+          "ratingCount": 257896,
           "updatedOn": "2026-11-30"
         },
         "iOS": {
@@ -130,7 +130,7 @@
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
           "rating": 4.4591107,
           "minDownloads": 10000000,
-          "ratingCount": 95638,
+          "ratingCount": 95636,
           "updatedOn": "2026-12-09"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7564754,
+          "rating": 4.756497,
           "minDownloads": 10000000,
-          "ratingCount": 286871,
+          "ratingCount": 286893,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
@@ -222,6 +222,18 @@
       "date": "2026-12-12",
       "version": "5.3.5",
       "content": "자주이용할께요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 223050162329638,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "임영숙",
+      "date": "2026-12-12",
+      "version": "9.3.56",
+      "content": "밀크브라운 넘 이쁘네용~^^",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -294,6 +306,18 @@
       "date": "2026-12-12",
       "version": "4.2.9",
       "content": "제가 제게 주는 생일선물 입니다~~~",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 31899899181594,
+      "appId": 3,
+      "os": "Android",
+      "rating": 5,
+      "author": "권혜숙",
+      "date": "2026-12-12",
+      "version": "7.1.8",
+      "content": "좋아요",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -282062,7 +282086,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10320,
+      "count": 10321,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -282102,7 +282126,7 @@
     {
       "appId": 3,
       "os": "Android",
-      "count": 3390,
+      "count": 3391,
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2024-10-27",
       "backfillEnd": "cutoff",
@@ -282177,7 +282201,7 @@
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-13",
-      "status": "failed"
+      "status": "cutoff"
     },
     {
       "appId": 7,
@@ -282206,7 +282230,6 @@
     "현대홈쇼핑 iOS",
     "롯데홈쇼핑 iOS",
     "홈앤쇼핑 iOS",
-    "NS홈쇼핑 iOS",
     "공영홈쇼핑 iOS"
   ]
 }
