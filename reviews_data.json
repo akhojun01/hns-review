@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14 15:59:20 KST",
+  "updatedAt": "2026-12-14 19:45:46 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23510,
+  "totalCount": 23511,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.79029,
+          "rating": 4.7902427,
           "minDownloads": 10000000,
-          "ratingCount": 600147,
+          "ratingCount": 600163,
           "updatedOn": "2026-12-09"
         },
         "iOS": {
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7989035,
+          "rating": 4.798861,
           "minDownloads": 10000000,
-          "ratingCount": 341394,
+          "ratingCount": 341402,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6965857,
+          "rating": 4.69612,
           "minDownloads": 10000000,
-          "ratingCount": 101269,
+          "ratingCount": 101298,
           "updatedOn": "2026-12-04"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7453837,
+          "rating": 4.7453947,
           "minDownloads": 10000000,
-          "ratingCount": 257922,
+          "ratingCount": 257927,
           "updatedOn": "2026-11-30"
         },
         "iOS": {
@@ -128,9 +128,9 @@
       "storeListings": {
         "Android": {
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
-          "rating": 4.459185,
+          "rating": 4.4587107,
           "minDownloads": 10000000,
-          "ratingCount": 95630,
+          "ratingCount": 95631,
           "updatedOn": "2026-12-09"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7568865,
+          "rating": 4.7570214,
           "minDownloads": 10000000,
-          "ratingCount": 287010,
+          "ratingCount": 287042,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
@@ -234,6 +234,18 @@
       "date": "2026-12-13",
       "version": "9.3.56",
       "content": "처음으로핸드폰으로주문해봣어요정말간편하게하는거참좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 254560764557738,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "김이화",
+      "date": "2026-12-13",
+      "version": "5.10.1",
+      "content": "넘 맛있었요~~",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -282426,7 +282438,7 @@
     {
       "appId": 6,
       "os": "Android",
-      "count": 3295,
+      "count": 3296,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
@@ -282461,7 +282473,7 @@
       "backfillOldestSeen": "2022-02-07",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-14",
-      "status": "cutoff"
+      "status": "failed"
     }
   ],
   "errors": [
@@ -282470,6 +282482,7 @@
     "현대홈쇼핑 iOS",
     "롯데홈쇼핑 iOS",
     "홈앤쇼핑 iOS",
-    "NS홈쇼핑 iOS"
+    "NS홈쇼핑 iOS",
+    "공영홈쇼핑 iOS"
   ]
 }
