@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15 10:15:59 KST",
+  "updatedAt": "2026-12-15 15:30:22 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23524,
+  "totalCount": 23527,
   "apps": [
     {
       "id": 1,
@@ -16,16 +16,16 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.790206,
+          "rating": 4.7902265,
           "minDownloads": 10000000,
-          "ratingCount": 600218,
+          "ratingCount": 600239,
           "updatedOn": "2026-12-09"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 190682,
+          "ratingCount": 190675,
           "ratingCountLabel": "19만개의 평가",
           "updatedOn": "2026-12-10"
         }
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7988615,
+          "rating": 4.7988553,
           "minDownloads": 10000000,
-          "ratingCount": 341412,
+          "ratingCount": 341416,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.696338,
+          "rating": 4.6958947,
           "minDownloads": 10000000,
-          "ratingCount": 101345,
-          "updatedOn": "2026-12-04"
+          "ratingCount": 101359,
+          "updatedOn": "2026-12-10"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 21661,
+          "ratingCount": 21630,
           "ratingCountLabel": "2.2만개의 평가",
           "updatedOn": "2026-10-29"
         }
@@ -100,18 +100,18 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.745841,
+          "rating": 4.7458816,
           "minDownloads": 10000000,
-          "ratingCount": 257938,
+          "ratingCount": 257944,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101740,
+          "ratingCount": 101741,
           "ratingCountLabel": "10만개의 평가",
-          "updatedOn": "2026-12-01"
+          "updatedOn": "2026-12-15"
         }
       }
     },
@@ -137,7 +137,7 @@
           "title": "홈앤쇼핑",
           "subtitle": "깐깐함이 찾은 정답, 홈앤쇼핑",
           "rating": 4.3,
-          "ratingCount": 2669,
+          "ratingCount": 2667,
           "ratingCountLabel": "2.7천개의 평가",
           "updatedOn": "2026-12-10"
         }
@@ -156,16 +156,16 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.756968,
+          "rating": 4.7569747,
           "minDownloads": 10000000,
-          "ratingCount": 287077,
+          "ratingCount": 287086,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
           "title": "NS홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.7,
-          "ratingCount": 67408,
+          "ratingCount": 67384,
           "ratingCountLabel": "6.7만개의 평가",
           "updatedOn": "2026-12-09"
         }
@@ -214,6 +214,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 193759382987167,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "김희정",
+      "date": "2026-12-14",
+      "version": "9.3.56",
+      "content": "아침에 먹으려고 구매했어요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 190982204654951,
       "appId": 6,
       "os": "Android",
@@ -234,6 +246,30 @@
       "date": "2026-12-14",
       "version": "4.3.7",
       "content": "내년에 결혼 할 우리 예비 며느리에게 크리스마스 선물로 주고 싶어서 구매합니다~~^^",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 178329206148933,
+      "appId": 3,
+      "os": "Android",
+      "rating": 5,
+      "author": "김정미",
+      "date": "2026-12-14",
+      "version": "7.1.8",
+      "content": "땅콩이 실하고 정말 고소합니다.",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 155382339765376,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "chu ggo",
+      "date": "2026-12-14",
+      "version": "9.3.56",
+      "content": "가벼워서좋다 발이편해보이고 디자인맘에든다아쉬운점굽높이5센티였음하는거",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -282494,7 +282530,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10333,
+      "count": 10335,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -282529,12 +282565,12 @@
       "backfillOldestSeen": "2024-08-19",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-15",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 3,
       "os": "Android",
-      "count": 3392,
+      "count": 3393,
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2024-10-27",
       "backfillEnd": "cutoff",
@@ -282632,5 +282668,7 @@
       "status": "cutoff"
     }
   ],
-  "errors": []
+  "errors": [
+    "CJ온스타일 iOS"
+  ]
 }
