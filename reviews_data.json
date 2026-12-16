@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16 09:56:21 KST",
+  "updatedAt": "2026-12-16 14:33:21 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23552,
+  "totalCount": 23557,
   "apps": [
     {
       "id": 1,
@@ -16,10 +16,10 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.790095,
+          "rating": 4.790056,
           "minDownloads": 10000000,
-          "ratingCount": 600352,
-          "updatedOn": "2026-12-09"
+          "ratingCount": 600375,
+          "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "GS SHOP",
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7988806,
+          "rating": 4.7989054,
           "minDownloads": 10000000,
-          "ratingCount": 341428,
+          "ratingCount": 341437,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6957774,
+          "rating": 4.695806,
           "minDownloads": 10000000,
-          "ratingCount": 101417,
+          "ratingCount": 101431,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7459054,
+          "rating": 4.745956,
           "minDownloads": 10000000,
-          "ratingCount": 257963,
+          "ratingCount": 257968,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -128,9 +128,9 @@
       "storeListings": {
         "Android": {
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
-          "rating": 4.4568987,
+          "rating": 4.458162,
           "minDownloads": 10000000,
-          "ratingCount": 95615,
+          "ratingCount": 95614,
           "updatedOn": "2026-12-09"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7571726,
+          "rating": 4.7573113,
           "minDownloads": 10000000,
-          "ratingCount": 287127,
+          "ratingCount": 287143,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
@@ -202,6 +202,18 @@
   ],
   "reviews": [
     {
+      "id": 281108464296855,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "조희순",
+      "date": "2026-12-15",
+      "version": "9.3.56",
+      "content": "편하고 좋을것 같아요. 사이즈가 큰 미국 친구에게 선물로 보낼꺼예요. 교환이나 반품이 어려운만큼 친구에게 잘 맞기를 바래봅니다.",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 267610167968943,
       "appId": 6,
       "os": "Android",
@@ -210,6 +222,18 @@
       "date": "2026-12-15",
       "version": "5.10.3",
       "content": "재구매 재구매. 하고 있는. 제품 입니다. 파스 알러지. 있으신분. 최고",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 244402828697453,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "김미영",
+      "date": "2026-12-15",
+      "version": "-",
+      "content": "녹는실앱플을처음써봐는데 참조은것같아요 다른저품도만이써봐는데만족을못했는데녹는실앱플은앞으로짝쓰고싶다느생각이드네요아주만족합니다",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -226,6 +250,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 131326440663736,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "윤복순",
+      "date": "2026-12-15",
+      "version": "9.3.43",
+      "content": "너무 좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 123990226646014,
       "appId": 6,
       "os": "Android",
@@ -234,6 +270,30 @@
       "date": "2026-12-15",
       "version": "5.10.2",
       "content": "물광좋아요 기미로 자신감이 없었는데~자신감 쑥쑥",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 78813391490881,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "우영선",
+      "date": "2026-12-15",
+      "version": "9.3.56",
+      "content": "조아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 52309601421018,
+      "appId": 4,
+      "os": "Android",
+      "rating": 5,
+      "author": "신영자",
+      "date": "2026-12-15",
+      "version": "4.3.7",
+      "content": "편하네요 여지껏 몰라서 계속 자동주문 비싸게 했네요~ㅠㅠ",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -282830,7 +282890,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10345,
+      "count": 10349,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -282890,7 +282950,7 @@
     {
       "appId": 4,
       "os": "Android",
-      "count": 2715,
+      "count": 2716,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-04",
       "backfillEnd": "cutoff",
