@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16 14:33:21 KST",
+  "updatedAt": "2026-12-16 18:43:34 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23557,
+  "totalCount": 23558,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.790056,
+          "rating": 4.79019,
           "minDownloads": 10000000,
-          "ratingCount": 600375,
+          "ratingCount": 600393,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7989054,
+          "rating": 4.798899,
           "minDownloads": 10000000,
-          "ratingCount": 341437,
+          "ratingCount": 341441,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.695806,
+          "rating": 4.6962237,
           "minDownloads": 10000000,
-          "ratingCount": 101431,
+          "ratingCount": 101450,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.745956,
+          "rating": 4.745977,
           "minDownloads": 10000000,
-          "ratingCount": 257968,
+          "ratingCount": 257974,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7573113,
+          "rating": 4.7574406,
           "minDownloads": 10000000,
-          "ratingCount": 287143,
+          "ratingCount": 287162,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
@@ -282,6 +282,18 @@
       "date": "2026-12-15",
       "version": "9.3.56",
       "content": "조아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 67914308269139,
+      "appId": 3,
+      "os": "Android",
+      "rating": 5,
+      "author": "김정화",
+      "date": "2026-12-15",
+      "version": "7.1.8",
+      "content": "고소하고 맛있어서 맨입으로도 자주 먹어요.",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -282905,7 +282917,7 @@
       "backfillOldestSeen": "2025-10-11",
       "backfillEnd": "page_limit",
       "lastSuccess": "2026-12-16",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 2,
@@ -282925,12 +282937,12 @@
       "backfillOldestSeen": "2024-08-19",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-16",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 3,
       "os": "Android",
-      "count": 3395,
+      "count": 3396,
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2024-10-27",
       "backfillEnd": "cutoff",
@@ -282945,7 +282957,7 @@
       "backfillOldestSeen": "2024-08-31",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-16",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 4,
@@ -282965,7 +282977,7 @@
       "backfillOldestSeen": "2024-12-03",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-16",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 5,
@@ -282985,7 +282997,7 @@
       "backfillOldestSeen": "2022-06-10",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-16",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 6,
@@ -283005,7 +283017,7 @@
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-16",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 7,
@@ -283025,8 +283037,16 @@
       "backfillOldestSeen": "2022-02-07",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-16",
-      "status": "cutoff"
+      "status": "failed"
     }
   ],
-  "errors": []
+  "errors": [
+    "GS홈쇼핑 iOS",
+    "CJ온스타일 iOS",
+    "현대홈쇼핑 iOS",
+    "롯데홈쇼핑 iOS",
+    "홈앤쇼핑 iOS",
+    "NS홈쇼핑 iOS",
+    "공영홈쇼핑 iOS"
+  ]
 }
