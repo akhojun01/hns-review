@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17 09:39:57 KST",
+  "updatedAt": "2026-12-17 14:35:44 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23578,
+  "totalCount": 23582,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.790279,
+          "rating": 4.7902794,
           "minDownloads": 10000000,
-          "ratingCount": 600453,
+          "ratingCount": 600476,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -44,16 +44,16 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7989216,
+          "rating": 4.798959,
           "minDownloads": 10000000,
-          "ratingCount": 341455,
+          "ratingCount": 341471,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 88056,
+          "ratingCount": 88065,
           "ratingCountLabel": "8.8만개의 평가",
           "updatedOn": "2026-12-14"
         }
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6960435,
+          "rating": 4.695633,
           "minDownloads": 10000000,
-          "ratingCount": 101530,
+          "ratingCount": 101554,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7459927,
+          "rating": 4.7460227,
           "minDownloads": 10000000,
-          "ratingCount": 258000,
+          "ratingCount": 258003,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -156,16 +156,16 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7573185,
+          "rating": 4.757165,
           "minDownloads": 10000000,
-          "ratingCount": 287184,
+          "ratingCount": 287191,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
           "title": "NS홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.7,
-          "ratingCount": 67426,
+          "ratingCount": 67430,
           "ratingCountLabel": "6.7만개의 평가",
           "updatedOn": "2026-12-16"
         }
@@ -193,7 +193,7 @@
           "title": "공영쇼핑 - 공영홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.3,
-          "ratingCount": 1879,
+          "ratingCount": 1878,
           "ratingCountLabel": "1.9천개의 평가",
           "updatedOn": "2026-11-09"
         }
@@ -201,6 +201,30 @@
     }
   ],
   "reviews": [
+    {
+      "id": 180277321988655,
+      "appId": 3,
+      "os": "Android",
+      "rating": 1,
+      "author": "신민주",
+      "date": "2026-12-16",
+      "version": "7.1.8",
+      "content": "두유 진짜 더럽게 맛이 없네요 산두유중 최악",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 80197168944216,
+      "appId": 3,
+      "os": "Android",
+      "rating": 5,
+      "author": "정혜영",
+      "date": "2026-12-16",
+      "version": "7.1.8",
+      "content": "오래신어도 아프지않고 편해요 언니가 신발편하니까 한번사서 신어보라고해서요 언니가 박서진 팬이라고요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
     {
       "id": 72119661571674,
       "appId": 3,
@@ -214,6 +238,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 10843289483624,
+      "appId": 4,
+      "os": "Android",
+      "rating": 5,
+      "author": "반동숙",
+      "date": "2026-12-16",
+      "version": "4.3.8",
+      "content": "진짜 편해요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 6440504899694,
       "appId": 6,
       "os": "Android",
@@ -222,6 +258,18 @@
       "date": "2026-12-16",
       "version": "-",
       "content": "잘 사용하고 있어요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 1111697153589,
+      "appId": 2,
+      "os": "Android",
+      "rating": 5,
+      "author": "고혜자",
+      "date": "2026-12-16",
+      "version": "9.1.4",
+      "content": "딸가족과 같이 살고있는데 손주도 쓸수있다고해서 주문했어요",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -283157,12 +283205,12 @@
       "backfillOldestSeen": "2025-10-11",
       "backfillEnd": "page_limit",
       "lastSuccess": "2026-12-17",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 2,
       "os": "Android",
-      "count": 1660,
+      "count": 1661,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-10-25",
       "backfillEnd": "cutoff",
@@ -283177,12 +283225,12 @@
       "backfillOldestSeen": "2024-08-19",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-17",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 3,
       "os": "Android",
-      "count": 3398,
+      "count": 3400,
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2024-10-27",
       "backfillEnd": "cutoff",
@@ -283197,12 +283245,12 @@
       "backfillOldestSeen": "2024-08-31",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-17",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 4,
       "os": "Android",
-      "count": 2718,
+      "count": 2719,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-04",
       "backfillEnd": "cutoff",
@@ -283217,7 +283265,7 @@
       "backfillOldestSeen": "2024-12-03",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-17",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 5,
@@ -283237,7 +283285,7 @@
       "backfillOldestSeen": "2022-06-10",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-17",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 6,
@@ -283257,7 +283305,7 @@
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-17",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 7,
@@ -283277,8 +283325,16 @@
       "backfillOldestSeen": "2022-02-07",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-17",
-      "status": "cutoff"
+      "status": "failed"
     }
   ],
-  "errors": []
+  "errors": [
+    "GS홈쇼핑 iOS",
+    "CJ온스타일 iOS",
+    "현대홈쇼핑 iOS",
+    "롯데홈쇼핑 iOS",
+    "홈앤쇼핑 iOS",
+    "NS홈쇼핑 iOS",
+    "공영홈쇼핑 iOS"
+  ]
 }
