@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17 14:35:44 KST",
+  "updatedAt": "2026-12-17 18:38:48 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23582,
+  "totalCount": 23587,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7902794,
+          "rating": 4.790296,
           "minDownloads": 10000000,
-          "ratingCount": 600476,
+          "ratingCount": 600509,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -44,10 +44,10 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.798959,
+          "rating": 4.7990084,
           "minDownloads": 10000000,
-          "ratingCount": 341471,
-          "updatedOn": "2026-12-10"
+          "ratingCount": 341479,
+          "updatedOn": "2026-12-17"
         },
         "iOS": {
           "title": "CJ온스타일",
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.695633,
+          "rating": 4.6957483,
           "minDownloads": 10000000,
-          "ratingCount": 101554,
+          "ratingCount": 101579,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7460227,
+          "rating": 4.7461147,
           "minDownloads": 10000000,
-          "ratingCount": 258003,
+          "ratingCount": 258016,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.757165,
+          "rating": 4.756897,
           "minDownloads": 10000000,
-          "ratingCount": 287191,
+          "ratingCount": 287212,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
@@ -202,6 +202,18 @@
   ],
   "reviews": [
     {
+      "id": 232096911936950,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "박혜숙",
+      "date": "2026-12-16",
+      "version": "9.3.56",
+      "content": "안 입은거같이 가벼워요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 180277321988655,
       "appId": 3,
       "os": "Android",
@@ -210,6 +222,42 @@
       "date": "2026-12-16",
       "version": "7.1.8",
       "content": "두유 진짜 더럽게 맛이 없네요 산두유중 최악",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 174128551160958,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "최태연",
+      "date": "2026-12-16",
+      "version": "5.10.3",
+      "content": "크기가 다릅니다 170. 정말",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 128543608001553,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "신현숙",
+      "date": "2026-12-16",
+      "version": "-",
+      "content": "좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 104646511317031,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "이희원",
+      "date": "2026-12-16",
+      "version": "9.3.57",
+      "content": "저는 오래전부터 여성청결제 질경이를 사용하고있는데 변함없는 제품에 늘 감사하게 생각합니다 좋은제품으로인해 제삶이 상쾌하고 자신감이 넘칩니다 저혼자 쓰기 아까워서 가까운 지인들에게 선물도한답니다 감사합니다",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -234,6 +282,18 @@
       "date": "2026-12-16",
       "version": "7.1.9",
       "content": "사과는 홍로가 젤맛있는거 같아요 계절과일이라 아쉬워요 잘먹었습니다 맛있어요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 60821389707778,
+      "appId": 1,
+      "os": "Android",
+      "rating": 4,
+      "author": "김경애",
+      "date": "2026-12-16",
+      "version": "9.3.56",
+      "content": "몇달째 발라보니 쫀쫀해지는 듯한 피부가 느껴져서 또 구매햅니다.",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -283190,7 +283250,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10350,
+      "count": 10354,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -283265,7 +283325,7 @@
       "backfillOldestSeen": "2024-12-03",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-17",
-      "status": "failed"
+      "status": "cutoff"
     },
     {
       "appId": 5,
@@ -283290,7 +283350,7 @@
     {
       "appId": 6,
       "os": "Android",
-      "count": 3304,
+      "count": 3305,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
@@ -283332,7 +283392,6 @@
     "GS홈쇼핑 iOS",
     "CJ온스타일 iOS",
     "현대홈쇼핑 iOS",
-    "롯데홈쇼핑 iOS",
     "홈앤쇼핑 iOS",
     "NS홈쇼핑 iOS",
     "공영홈쇼핑 iOS"
