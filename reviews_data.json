@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16 18:43:34 KST",
+  "updatedAt": "2026-12-17 09:39:57 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23558,
+  "totalCount": 23578,
   "apps": [
     {
       "id": 1,
@@ -16,18 +16,18 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.79019,
+          "rating": 4.790279,
           "minDownloads": 10000000,
-          "ratingCount": 600393,
+          "ratingCount": 600453,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 190706,
+          "ratingCount": 190762,
           "ratingCountLabel": "19만개의 평가",
-          "updatedOn": "2026-12-10"
+          "updatedOn": "2026-12-16"
         }
       }
     },
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.798899,
+          "rating": 4.7989216,
           "minDownloads": 10000000,
-          "ratingCount": 341441,
+          "ratingCount": 341455,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6962237,
+          "rating": 4.6960435,
           "minDownloads": 10000000,
-          "ratingCount": 101450,
+          "ratingCount": 101530,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 21662,
+          "ratingCount": 21715,
           "ratingCountLabel": "2.2만개의 평가",
           "updatedOn": "2026-12-15"
         }
@@ -100,16 +100,16 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.745977,
+          "rating": 4.7459927,
           "minDownloads": 10000000,
-          "ratingCount": 257974,
+          "ratingCount": 258000,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101741,
+          "ratingCount": 101754,
           "ratingCountLabel": "10만개의 평가",
           "updatedOn": "2026-12-15"
         }
@@ -128,9 +128,9 @@
       "storeListings": {
         "Android": {
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
-          "rating": 4.458162,
+          "rating": 4.456836,
           "minDownloads": 10000000,
-          "ratingCount": 95614,
+          "ratingCount": 95616,
           "updatedOn": "2026-12-09"
         },
         "iOS": {
@@ -156,18 +156,18 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7574406,
+          "rating": 4.7573185,
           "minDownloads": 10000000,
-          "ratingCount": 287162,
+          "ratingCount": 287184,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
           "title": "NS홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.7,
-          "ratingCount": 67412,
+          "ratingCount": 67426,
           "ratingCountLabel": "6.7만개의 평가",
-          "updatedOn": "2026-12-09"
+          "updatedOn": "2026-12-16"
         }
       }
     },
@@ -201,6 +201,30 @@
     }
   ],
   "reviews": [
+    {
+      "id": 72119661571674,
+      "appId": 3,
+      "os": "Android",
+      "rating": 4,
+      "author": "h mh",
+      "date": "2026-12-16",
+      "version": "7.1.9",
+      "content": "사과는 홍로가 젤맛있는거 같아요 계절과일이라 아쉬워요 잘먹었습니다 맛있어요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 6440504899694,
+      "appId": 6,
+      "os": "Android",
+      "rating": 3,
+      "author": "유임국 (부산헤라)",
+      "date": "2026-12-16",
+      "version": "-",
+      "content": "잘 사용하고 있어요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
     {
       "id": 281108464296855,
       "appId": 1,
@@ -238,6 +262,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 240237106531682,
+      "appId": 2,
+      "os": "Android",
+      "rating": 5,
+      "author": "Gumja Seo",
+      "date": "2026-12-15",
+      "version": "7.7.5",
+      "content": "공유",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 200425650586273,
       "appId": 1,
       "os": "Android",
@@ -246,6 +282,42 @@
       "date": "2026-12-15",
       "version": "9.3.56",
       "content": "심야에 우연히 방송채널 돌렸다가 득템하네요~^^",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 194991819788042,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "Younghee Kim",
+      "date": "2026-12-15",
+      "version": "9.3.56",
+      "content": "9 너무예뻐요🤩",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 192517362774237,
+      "appId": 4,
+      "os": "Android",
+      "rating": 5,
+      "author": "강성해",
+      "date": "2026-12-15",
+      "version": "4.3.7",
+      "content": "색상이 다 좋아서 주문했어요 만족합니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 132284291018106,
+      "appId": 5,
+      "os": "Android",
+      "rating": 5,
+      "author": "박혜선",
+      "date": "2026-12-15",
+      "version": "3.8.16",
+      "content": "피부각질땜 많이기다려집니다~~많이고민하다 샀어요~~식구들과 나눠써야겠어요^^",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -270,6 +342,30 @@
       "date": "2026-12-15",
       "version": "5.10.2",
       "content": "물광좋아요 기미로 자신감이 없었는데~자신감 쑥쑥",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 81672812444988,
+      "appId": 1,
+      "os": "iOS",
+      "rating": 1,
+      "author": "솔숲2",
+      "date": "2026-12-15",
+      "version": "6.2.56",
+      "content": "[잇 부츠!] 우연히 발견한 부츠, 만족감이 너무 높아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 80667479657662,
+      "appId": 4,
+      "os": "Android",
+      "rating": 5,
+      "author": "이향숙",
+      "date": "2026-12-15",
+      "version": "4.3.8",
+      "content": "주문했어요 좋은상품 구매해서 좋으네요ㅎ",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -322,6 +418,30 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 36603449168403,
+      "appId": 3,
+      "os": "Android",
+      "rating": 5,
+      "author": "정윤숙",
+      "date": "2026-12-15",
+      "version": "7.1.8",
+      "content": "참 살샀다 생각이 드네요 잘입겠습니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 279746118325584,
+      "appId": 4,
+      "os": "iOS",
+      "rating": 5,
+      "author": "찌민공주",
+      "date": "2026-12-14",
+      "version": "4.3.7",
+      "content": "[너무 마음에드는 팬티] 아빠 생일선물로 팬티샀어요\n팬티가 너무 이쁘고 아빠마음에 쏙 든데요\n팬티 잘 입을수 일을거 에요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 279718182365763,
       "appId": 6,
       "os": "Android",
@@ -354,6 +474,18 @@
       "date": "2026-12-14",
       "version": "9.3.55",
       "content": "게스라 믿고 주문합니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 220624393560271,
+      "appId": 4,
+      "os": "iOS",
+      "rating": 5,
+      "author": "켈빈오리",
+      "date": "2026-12-14",
+      "version": "4.3.7",
+      "content": "[명품 속옷] 정품에 가격이 저렴 색깜도 좋네요",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -442,6 +574,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 188202573347908,
+      "appId": 6,
+      "os": "iOS",
+      "rating": 4,
+      "author": "미치신 듯",
+      "date": "2026-12-14",
+      "version": "5.10.3",
+      "content": "[좋아요] 나에게 더 좋은거로 다가와라",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 185884339291208,
       "appId": 4,
       "os": "Android",
@@ -450,6 +594,18 @@
       "date": "2026-12-14",
       "version": "4.3.7",
       "content": "내년에 결혼 할 우리 예비 며느리에게 크리스마스 선물로 주고 싶어서 구매합니다~~^^",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 184388906347220,
+      "appId": 2,
+      "os": "iOS",
+      "rating": 4,
+      "author": "변남준",
+      "date": "2026-12-14",
+      "version": "9.0.1",
+      "content": "[테일러드 데님] 최고최고",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -486,6 +642,42 @@
       "date": "2026-12-14",
       "version": "5.10.3",
       "content": "너무 좋아요 향도오래가고 이제품 쓰고있어요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 169841183162572,
+      "appId": 1,
+      "os": "iOS",
+      "rating": 5,
+      "author": "골골드",
+      "date": "2026-12-14",
+      "version": "6.2.56",
+      "content": "[부츠] 예쁜 부츠 감사요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 167507265266956,
+      "appId": 6,
+      "os": "iOS",
+      "rating": 5,
+      "author": "리뷰. .",
+      "date": "2026-12-14",
+      "version": "5.10.3",
+      "content": "[리뷰] 좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 167326908638969,
+      "appId": 3,
+      "os": "iOS",
+      "rating": 5,
+      "author": "신갈나무",
+      "date": "2026-12-14",
+      "version": "4.0.5",
+      "content": "[신뢰] 현대백화점을 오랬동안 이용해서 인지 다른 홈쇼핑에 비해 제품에 신뢰가 가요.",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -598,6 +790,30 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 69727431371728,
+      "appId": 6,
+      "os": "iOS",
+      "rating": 5,
+      "author": "도원💕",
+      "date": "2026-12-14",
+      "version": "5.10.3",
+      "content": "[뷰티] 기대되는 마데카",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 55303856656305,
+      "appId": 3,
+      "os": "iOS",
+      "rating": 5,
+      "author": "강냉이구이",
+      "date": "2026-12-14",
+      "version": "4.0.5",
+      "content": "[현대홈쇼핑 제품은 품질이 좋아 믿고 구매합니다.] 믿고 구매합니다.",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 51611908281513,
       "appId": 6,
       "os": "Android",
@@ -682,6 +898,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 1087982058337,
+      "appId": 3,
+      "os": "iOS",
+      "rating": 1,
+      "author": "뉴슈가랑놀자",
+      "date": "2026-12-14",
+      "version": "4.0.5",
+      "content": "[터무니없는 광고에 속았네요.] 넘 심각하게 안 좋네요. 교환 반품 원합니다.",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 277716596479799,
       "appId": 5,
       "os": "Android",
@@ -738,6 +966,18 @@
       "date": "2026-12-13",
       "version": "5.10.1",
       "content": "넘 맛있었요~~",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 176503529940751,
+      "appId": 3,
+      "os": "iOS",
+      "rating": 5,
+      "author": "빛과 맛소금",
+      "date": "2026-12-13",
+      "version": "4.0.5",
+      "content": "[부모님이 꼭 필요햇던 콘드로이친] 선물로 드렸는데 많이 좋아하시네요 항상 드시던 제품이여서 좋은 구성으로 잘 샀습니다",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -282902,91 +283142,91 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10349,
+      "count": 10350,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "status": "cutoff"
     },
     {
       "appId": 1,
       "os": "iOS",
-      "count": 516,
+      "count": 518,
       "earliestDate": "2025-10-11",
       "backfillOldestSeen": "2025-10-11",
       "backfillEnd": "page_limit",
-      "lastSuccess": "2026-12-16",
-      "status": "failed"
+      "lastSuccess": "2026-12-17",
+      "status": "cutoff"
     },
     {
       "appId": 2,
       "os": "Android",
-      "count": 1659,
+      "count": 1660,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-10-25",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "status": "cutoff"
     },
     {
       "appId": 2,
       "os": "iOS",
-      "count": 176,
+      "count": 177,
       "earliestDate": "2025-01-11",
       "backfillOldestSeen": "2024-08-19",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
-      "status": "failed"
+      "lastSuccess": "2026-12-17",
+      "status": "cutoff"
     },
     {
       "appId": 3,
       "os": "Android",
-      "count": 3396,
+      "count": 3398,
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2024-10-27",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "status": "cutoff"
     },
     {
       "appId": 3,
       "os": "iOS",
-      "count": 470,
+      "count": 474,
       "earliestDate": "2025-01-06",
       "backfillOldestSeen": "2024-08-31",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
-      "status": "failed"
+      "lastSuccess": "2026-12-17",
+      "status": "cutoff"
     },
     {
       "appId": 4,
       "os": "Android",
-      "count": 2716,
+      "count": 2718,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-04",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "status": "cutoff"
     },
     {
       "appId": 4,
       "os": "iOS",
-      "count": 193,
+      "count": 195,
       "earliestDate": "2025-01-09",
       "backfillOldestSeen": "2024-12-03",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
-      "status": "failed"
+      "lastSuccess": "2026-12-17",
+      "status": "cutoff"
     },
     {
       "appId": 5,
       "os": "Android",
-      "count": 255,
+      "count": 256,
       "earliestDate": "2025-01-03",
       "backfillOldestSeen": "2024-06-19",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "status": "cutoff"
     },
     {
@@ -282996,28 +283236,28 @@
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2022-06-10",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
-      "status": "failed"
+      "lastSuccess": "2026-12-17",
+      "status": "cutoff"
     },
     {
       "appId": 6,
       "os": "Android",
-      "count": 3303,
+      "count": 3304,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "status": "cutoff"
     },
     {
       "appId": 6,
       "os": "iOS",
-      "count": 353,
+      "count": 356,
       "earliestDate": "2025-01-02",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
-      "status": "failed"
+      "lastSuccess": "2026-12-17",
+      "status": "cutoff"
     },
     {
       "appId": 7,
@@ -283026,7 +283266,7 @@
       "earliestDate": "2025-01-10",
       "backfillOldestSeen": "2024-02-28",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
+      "lastSuccess": "2026-12-17",
       "status": "cutoff"
     },
     {
@@ -283036,17 +283276,9 @@
       "earliestDate": "2025-05-13",
       "backfillOldestSeen": "2022-02-07",
       "backfillEnd": "cutoff",
-      "lastSuccess": "2026-12-16",
-      "status": "failed"
+      "lastSuccess": "2026-12-17",
+      "status": "cutoff"
     }
   ],
-  "errors": [
-    "GS홈쇼핑 iOS",
-    "CJ온스타일 iOS",
-    "현대홈쇼핑 iOS",
-    "롯데홈쇼핑 iOS",
-    "홈앤쇼핑 iOS",
-    "NS홈쇼핑 iOS",
-    "공영홈쇼핑 iOS"
-  ]
+  "errors": []
 }
