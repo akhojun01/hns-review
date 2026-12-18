@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18 14:33:02 KST",
+  "updatedAt": "2026-12-18 18:38:07 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23612,
+  "totalCount": 23615,
   "apps": [
     {
       "id": 1,
@@ -16,16 +16,16 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.790021,
+          "rating": 4.7900133,
           "minDownloads": 10000000,
-          "ratingCount": 600658,
+          "ratingCount": 600668,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 190795,
+          "ratingCount": 190794,
           "ratingCountLabel": "19만개의 평가",
           "updatedOn": "2026-12-16"
         }
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7990885,
+          "rating": 4.7990823,
           "minDownloads": 10000000,
-          "ratingCount": 341499,
+          "ratingCount": 341501,
           "updatedOn": "2026-12-17"
         },
         "iOS": {
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.695556,
+          "rating": 4.695389,
           "minDownloads": 10000000,
-          "ratingCount": 101687,
+          "ratingCount": 101707,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 21725,
+          "ratingCount": 21759,
           "ratingCountLabel": "2.2만개의 평가",
           "updatedOn": "2026-12-15"
         }
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7462177,
+          "rating": 4.7462883,
           "minDownloads": 10000000,
-          "ratingCount": 258035,
+          "ratingCount": 258039,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -130,7 +130,7 @@
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
           "rating": 4.456836,
           "minDownloads": 10000000,
-          "ratingCount": 95600,
+          "ratingCount": 95595,
           "updatedOn": "2026-12-09"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7567396,
+          "rating": 4.756771,
           "minDownloads": 10000000,
-          "ratingCount": 287270,
+          "ratingCount": 287284,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
@@ -226,6 +226,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 190648877015092,
+      "appId": 3,
+      "os": "Android",
+      "rating": 3,
+      "author": "이상배",
+      "date": "2026-12-17",
+      "version": "-",
+      "content": "전화 문자 하셔서 보험권유 광고 싫습니다! 한번 더 전화 문자 하시면 모든 현대관련 상품(쇼핑.자동차.카드.보험....) 삼성으로 바뀌어 버릴것입니다!",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 183556177730285,
       "appId": 3,
       "os": "Android",
@@ -282,6 +294,30 @@
       "date": "2026-12-17",
       "version": "7.1.9",
       "content": "지금까지 먹어본 세척사과 중 최고의 맛",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 60855436431840,
+      "appId": 4,
+      "os": "Android",
+      "rating": 5,
+      "author": "김선미",
+      "date": "2026-12-17",
+      "version": "4.3.8",
+      "content": "폭립 정말 반가워요 오랜만 기다렸엉",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 55147028903170,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "김민수",
+      "date": "2026-12-17",
+      "version": "9.3.56",
+      "content": "굿",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -87674,7 +87710,7 @@
       "appId": 7,
       "os": "Android",
       "rating": 1,
-      "author": "이수연",
+      "author": "klsssuyu",
       "date": "2026-04-07",
       "version": "2.2.9",
       "content": "판매자가 품절됬다고 취소요청한지 하루가 지나도 시스템 적으로 바로 품절상룸으로 변경할수 없음을 양해해 달라고 말하는 곳. 취소가 되어도 사용한 적립금은 당일내에 돌아오지만 언제 돌아올지는 알수없다는곳. 만약 적립금 유효기한이 오늘이라면 언제 돌아오는지도 모르는 적립금을 오늘내로만 사용할수 있는곳. 여기는 상담사가 대체 왜 있는지도 모르겠는곳. 모든말에 양해해달라고 하며 개선의지는 1도없고 양해와 죄송이라는 말 외에는 할줄아는말이 없음",
@@ -283550,7 +283586,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10361,
+      "count": 10362,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -283590,7 +283626,7 @@
     {
       "appId": 3,
       "os": "Android",
-      "count": 3405,
+      "count": 3406,
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2024-10-27",
       "backfillEnd": "cutoff",
@@ -283610,7 +283646,7 @@
     {
       "appId": 4,
       "os": "Android",
-      "count": 2722,
+      "count": 2723,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-04",
       "backfillEnd": "cutoff",
@@ -283645,7 +283681,7 @@
       "backfillOldestSeen": "2022-06-10",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-18",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 6,
@@ -283665,7 +283701,7 @@
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-18",
-      "status": "failed"
+      "status": "cutoff"
     },
     {
       "appId": 7,
@@ -283693,6 +283729,6 @@
     "CJ온스타일 iOS",
     "현대홈쇼핑 iOS",
     "롯데홈쇼핑 iOS",
-    "NS홈쇼핑 iOS"
+    "홈앤쇼핑 iOS"
   ]
 }
