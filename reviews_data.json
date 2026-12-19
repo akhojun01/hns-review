@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19 09:37:29 KST",
+  "updatedAt": "2026-12-19 14:26:58 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23621,
+  "totalCount": 23624,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.790237,
+          "rating": 4.7902846,
           "minDownloads": 10000000,
-          "ratingCount": 600729,
+          "ratingCount": 600756,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7991686,
+          "rating": 4.799001,
           "minDownloads": 10000000,
-          "ratingCount": 341520,
+          "ratingCount": 341530,
           "updatedOn": "2026-12-17"
         },
         "iOS": {
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.693168,
+          "rating": 4.6937447,
           "minDownloads": 10000000,
-          "ratingCount": 101757,
+          "ratingCount": 101774,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7460318,
+          "rating": 4.745922,
           "minDownloads": 10000000,
-          "ratingCount": 258053,
+          "ratingCount": 258059,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -128,9 +128,9 @@
       "storeListings": {
         "Android": {
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
-          "rating": 4.456836,
+          "rating": 4.4567614,
           "minDownloads": 10000000,
-          "ratingCount": 95590,
+          "ratingCount": 95589,
           "updatedOn": "2026-12-09"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7570467,
+          "rating": 4.7571154,
           "minDownloads": 10000000,
-          "ratingCount": 287321,
+          "ratingCount": 287333,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
@@ -202,6 +202,18 @@
   ],
   "reviews": [
     {
+      "id": 274299715188047,
+      "appId": 2,
+      "os": "Android",
+      "rating": 3,
+      "author": "بسم الله الحمد لله",
+      "date": "2026-12-18",
+      "version": "-",
+      "content": "오늘부터 접속이 안됨",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 243455507365723,
       "appId": 3,
       "os": "Android",
@@ -210,6 +222,30 @@
       "date": "2026-12-18",
       "version": "7.1.9",
       "content": "색이 넘 예쁘고 맛도 일품 이에요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 168581218118674,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "전옥화",
+      "date": "2026-12-18",
+      "version": "5.10.2",
+      "content": "싸고질좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 81838736827003,
+      "appId": 4,
+      "os": "Android",
+      "rating": 5,
+      "author": "최정원",
+      "date": "2026-12-18",
+      "version": "4.3.8",
+      "content": "가까운곳 운전하면서 외출할때 편한 기장 같아요",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -283673,12 +283709,12 @@
       "backfillOldestSeen": "2025-10-11",
       "backfillEnd": "page_limit",
       "lastSuccess": "2026-12-19",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 2,
       "os": "Android",
-      "count": 1661,
+      "count": 1662,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-10-25",
       "backfillEnd": "cutoff",
@@ -283718,7 +283754,7 @@
     {
       "appId": 4,
       "os": "Android",
-      "count": 2724,
+      "count": 2725,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-04",
       "backfillEnd": "cutoff",
@@ -283753,12 +283789,12 @@
       "backfillOldestSeen": "2022-06-10",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-19",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 6,
       "os": "Android",
-      "count": 3308,
+      "count": 3309,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
@@ -283796,5 +283832,8 @@
       "status": "cutoff"
     }
   ],
-  "errors": []
+  "errors": [
+    "GS홈쇼핑 iOS",
+    "홈앤쇼핑 iOS"
+  ]
 }
