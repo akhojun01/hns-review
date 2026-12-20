@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20 14:26:40 KST",
+  "updatedAt": "2026-12-20 18:27:47 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23655,
+  "totalCount": 23658,
   "apps": [
     {
       "id": 1,
@@ -16,16 +16,16 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7902946,
+          "rating": 4.7904344,
           "minDownloads": 10000000,
-          "ratingCount": 600871,
+          "ratingCount": 600897,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 190848,
+          "ratingCount": 190858,
           "ratingCountLabel": "19만개의 평가",
           "updatedOn": "2026-12-16"
         }
@@ -44,16 +44,16 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7990212,
+          "rating": 4.7988605,
           "minDownloads": 10000000,
-          "ratingCount": 341579,
+          "ratingCount": 341586,
           "updatedOn": "2026-12-17"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 88104,
+          "ratingCount": 88111,
           "ratingCountLabel": "8.8만개의 평가",
           "updatedOn": "2026-12-14"
         }
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.697376,
+          "rating": 4.6980553,
           "minDownloads": 10000000,
-          "ratingCount": 101958,
+          "ratingCount": 102005,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 21824,
+          "ratingCount": 21857,
           "ratingCountLabel": "2.2만개의 평가",
           "updatedOn": "2026-12-15"
         }
@@ -100,16 +100,16 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7459483,
+          "rating": 4.7460394,
           "minDownloads": 10000000,
-          "ratingCount": 258095,
+          "ratingCount": 258104,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101774,
+          "ratingCount": 101775,
           "ratingCountLabel": "10만개의 평가",
           "updatedOn": "2026-12-15"
         }
@@ -130,7 +130,7 @@
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
           "rating": 4.4566536,
           "minDownloads": 10000000,
-          "ratingCount": 95582,
+          "ratingCount": 95573,
           "updatedOn": "2026-12-09"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7569966,
+          "rating": 4.7571435,
           "minDownloads": 10000000,
-          "ratingCount": 287414,
+          "ratingCount": 287440,
           "updatedOn": "2026-12-07"
         },
         "iOS": {
@@ -286,6 +286,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 165270127070611,
+      "appId": 3,
+      "os": "Android",
+      "rating": 5,
+      "author": "김기숙",
+      "date": "2026-12-19",
+      "version": "7.1.9",
+      "content": "향도.맛도 넘 좋아요~ㅎㅎ",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 159108250426035,
       "appId": 1,
       "os": "Android",
@@ -342,6 +354,18 @@
       "date": "2026-12-19",
       "version": "9.1.4",
       "content": "반값세일에 보자 마다 주문했어요 빨리 오면 좋겠어요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 148576557431458,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "김영아",
+      "date": "2026-12-19",
+      "version": "9.3.57",
+      "content": "기다렸습니다~~~~~ 다른 여러 종류의 제품들을 써 보았지만...내 머리엔...역시 실크 테라피~~~ 다른 제품은 쓸래야 쓸수가 없어요~~~",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -534,6 +558,18 @@
       "date": "2026-12-18",
       "version": "7.1.9",
       "content": "잘먹고있습니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 105533264424659,
+      "appId": 3,
+      "os": "iOS",
+      "rating": 5,
+      "author": "미니가감자를만날때",
+      "date": "2026-12-18",
+      "version": "4.0.6",
+      "content": "[조선호텔이불] 면이부드럽고 가볍고 포근해요^^침대에 자꾸눕고싶은이불입니다",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -284066,7 +284102,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10373,
+      "count": 10374,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -284081,7 +284117,7 @@
       "backfillOldestSeen": "2025-10-11",
       "backfillEnd": "page_limit",
       "lastSuccess": "2026-12-20",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 2,
@@ -284106,7 +284142,7 @@
     {
       "appId": 3,
       "os": "Android",
-      "count": 3421,
+      "count": 3422,
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2024-10-27",
       "backfillEnd": "cutoff",
@@ -284116,7 +284152,7 @@
     {
       "appId": 3,
       "os": "iOS",
-      "count": 477,
+      "count": 478,
       "earliestDate": "2025-01-06",
       "backfillOldestSeen": "2024-08-31",
       "backfillEnd": "cutoff",
@@ -284141,7 +284177,7 @@
       "backfillOldestSeen": "2024-12-03",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-20",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 5,
@@ -284181,7 +284217,7 @@
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-20",
-      "status": "cutoff"
+      "status": "failed"
     },
     {
       "appId": 7,
@@ -284201,10 +284237,14 @@
       "backfillOldestSeen": "2022-02-07",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-20",
-      "status": "cutoff"
+      "status": "failed"
     }
   ],
   "errors": [
-    "홈앤쇼핑 iOS"
+    "GS홈쇼핑 iOS",
+    "롯데홈쇼핑 iOS",
+    "홈앤쇼핑 iOS",
+    "NS홈쇼핑 iOS",
+    "공영홈쇼핑 iOS"
   ]
 }
