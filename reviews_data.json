@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21 14:52:33 KST",
+  "updatedAt": "2026-12-21 18:48:42 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23682,
+  "totalCount": 23686,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7903814,
+          "rating": 4.790258,
           "minDownloads": 10000000,
-          "ratingCount": 601042,
+          "ratingCount": 601086,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -44,18 +44,18 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.799033,
+          "rating": 4.7989964,
           "minDownloads": 10000000,
-          "ratingCount": 341622,
+          "ratingCount": 341626,
           "updatedOn": "2026-12-17"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 88116,
+          "ratingCount": 88114,
           "ratingCountLabel": "8.8만개의 평가",
-          "updatedOn": "2026-12-21"
+          "updatedOn": "2026-12-14"
         }
       }
     },
@@ -72,17 +72,17 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.696743,
+          "rating": 4.6971693,
           "minDownloads": 10000000,
-          "ratingCount": 102081,
+          "ratingCount": 102107,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
-          "rating": 4.54243,
-          "ratingCount": 21896,
-          "ratingCountLabel": "",
+          "rating": 4.5,
+          "ratingCount": 21887,
+          "ratingCountLabel": "2.2만개의 평가",
           "updatedOn": "2026-12-15"
         }
       }
@@ -100,16 +100,16 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.746143,
+          "rating": 4.7459755,
           "minDownloads": 10000000,
-          "ratingCount": 258130,
+          "ratingCount": 258141,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101785,
+          "ratingCount": 101784,
           "ratingCountLabel": "10만개의 평가",
           "updatedOn": "2026-12-21"
         }
@@ -156,18 +156,18 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.757232,
+          "rating": 4.757294,
           "minDownloads": 10000000,
-          "ratingCount": 287512,
+          "ratingCount": 287548,
           "updatedOn": "2026-12-18"
         },
         "iOS": {
           "title": "NS홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.7,
-          "ratingCount": 67482,
+          "ratingCount": 67479,
           "ratingCountLabel": "6.7만개의 평가",
-          "updatedOn": "2026-12-21"
+          "updatedOn": "2026-12-16"
         }
       }
     },
@@ -286,6 +286,42 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 190957556707613,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "조초형",
+      "date": "2026-12-20",
+      "version": "5.10.3",
+      "content": "먹는 것을 많이해서 좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 179147934879389,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "유병필",
+      "date": "2026-12-20",
+      "version": "9.3.56",
+      "content": "맛이좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 148348148444095,
+      "appId": 1,
+      "os": "Android",
+      "rating": 4,
+      "author": "강연자",
+      "date": "2026-12-20",
+      "version": "9.3.56",
+      "content": "염색도 잘되고 컬러도 너무예뻐서 다시 구매 했습니다.😀👍",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 111496799624924,
       "appId": 4,
       "os": "Android",
@@ -330,6 +366,18 @@
       "date": "2026-12-20",
       "version": "4.3.7",
       "content": "착용감 편해서 좋아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 5643028605306,
+      "appId": 2,
+      "os": "Android",
+      "rating": 4,
+      "author": "이혜숙",
+      "date": "2026-12-20",
+      "version": "9.1.4",
+      "content": "배송이 빨라서 좋아요~",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -990,8 +1038,8 @@
       "date": "2026-12-17",
       "version": "2.3.12",
       "content": "앱을 열면 유효하지 않은 인증서라는 창이 계속 떠요.",
-      "devReply": "",
-      "teamStatus": "미확인"
+      "devReply": "안녕하세요. 고객님 공영쇼핑 담당자입니다. 이용에 불편드려죄송합니다. 해당 오류는 담당부서에서 확인하여 수정완료 되었습니다.주신 의견을 발판삼아 더욱 노력하는 공영쇼핑이 되겠습니다.감사합니다.",
+      "teamStatus": "답변완료"
     },
     {
       "id": 195836618727525,
@@ -1134,8 +1182,8 @@
       "date": "2026-12-17",
       "version": "2.3.12",
       "content": "앱 여니까 ( 유효하지 않은 인증서입니다.계속 진행하시겠습니까? 취소, 확인 ) 나와서 취소 누르면 화면에 아무것도 안나오는 백색화면에 먹통이고 확인 누르면 잠깐 멀쩡해졌다가 다시 유효~ 어쩌고가 나옵니다. 업데이트는 했었고 삭제후 다시 설치는 아직 안했는데 어떻게 하면 될까요? 적립금 빨리 써야 되요. 빠른 답변 부탁드려요..",
-      "devReply": "",
-      "teamStatus": "미확인"
+      "devReply": "안녕하세요. 고객님 공영쇼핑 담당자입니다. 이용에 불편드려죄송합니다. 해당 오류는 담당부서에서 확인하여 수정완료 되었습니다.주신 의견을 발판삼아 더욱 노력하는 공영쇼핑이 되겠습니다.감사합니다.",
+      "teamStatus": "답변완료"
     },
     {
       "id": 15148938864124,
@@ -284390,7 +284438,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10386,
+      "count": 10388,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -284410,7 +284458,7 @@
     {
       "appId": 2,
       "os": "Android",
-      "count": 1668,
+      "count": 1669,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-10-25",
       "backfillEnd": "cutoff",
@@ -284490,7 +284538,7 @@
     {
       "appId": 6,
       "os": "Android",
-      "count": 3312,
+      "count": 3313,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
@@ -284505,7 +284553,7 @@
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
       "lastSuccess": "2026-12-21",
-      "status": "failed"
+      "status": "cutoff"
     },
     {
       "appId": 7,
@@ -284534,7 +284582,6 @@
     "현대홈쇼핑 iOS",
     "롯데홈쇼핑 iOS",
     "홈앤쇼핑 iOS",
-    "NS홈쇼핑 iOS",
     "공영홈쇼핑 iOS"
   ]
 }
