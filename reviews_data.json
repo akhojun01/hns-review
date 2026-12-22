@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22 14:40:50 KST",
+  "updatedAt": "2026-12-22 18:41:40 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23707,
+  "totalCount": 23708,
   "apps": [
     {
       "id": 1,
@@ -16,9 +16,9 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.79028,
+          "rating": 4.790287,
           "minDownloads": 10000000,
-          "ratingCount": 601163,
+          "ratingCount": 601184,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -44,9 +44,9 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7989407,
+          "rating": 4.798947,
           "minDownloads": 10000000,
-          "ratingCount": 341664,
+          "ratingCount": 341666,
           "updatedOn": "2026-12-17"
         },
         "iOS": {
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6978593,
+          "rating": 4.6980615,
           "minDownloads": 10000000,
-          "ratingCount": 102181,
+          "ratingCount": 102197,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7458863,
+          "rating": 4.7458982,
           "minDownloads": 10000000,
-          "ratingCount": 258158,
+          "ratingCount": 258171,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7565503,
+          "rating": 4.7566447,
           "minDownloads": 10000000,
-          "ratingCount": 287621,
+          "ratingCount": 287636,
           "updatedOn": "2026-12-18"
         },
         "iOS": {
@@ -234,6 +234,18 @@
       "date": "2026-12-21",
       "version": "7.1.9",
       "content": "언제나 실수없이 살수있어서 조아요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 153909540518286,
+      "appId": 4,
+      "os": "Android",
+      "rating": 5,
+      "author": "장철호",
+      "date": "2026-12-21",
+      "version": "4.3.3",
+      "content": "식감이 너무 먹음직스러워서 주문합니다 크리스마스에 가족과 같이 먹으려구요",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -284750,7 +284762,7 @@
     {
       "appId": 4,
       "os": "Android",
-      "count": 2734,
+      "count": 2735,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-04",
       "backfillEnd": "cutoff",
