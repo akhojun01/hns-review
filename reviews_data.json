@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22 09:39:11 KST",
+  "updatedAt": "2026-12-22 14:40:50 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23705,
+  "totalCount": 23707,
   "apps": [
     {
       "id": 1,
@@ -16,16 +16,16 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7903547,
+          "rating": 4.79028,
           "minDownloads": 10000000,
-          "ratingCount": 601145,
+          "ratingCount": 601163,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 190873,
+          "ratingCount": 190902,
           "ratingCountLabel": "19만개의 평가",
           "updatedOn": "2026-12-16"
         }
@@ -44,18 +44,18 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.79912,
+          "rating": 4.7989407,
           "minDownloads": 10000000,
-          "ratingCount": 341654,
+          "ratingCount": 341664,
           "updatedOn": "2026-12-17"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 88114,
+          "ratingCount": 88125,
           "ratingCountLabel": "8.8만개의 평가",
-          "updatedOn": "2026-12-14"
+          "updatedOn": "2026-12-21"
         }
       }
     },
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6980653,
+          "rating": 4.6978593,
           "minDownloads": 10000000,
-          "ratingCount": 102164,
+          "ratingCount": 102181,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 21887,
+          "ratingCount": 21926,
           "ratingCountLabel": "2.2만개의 평가",
           "updatedOn": "2026-12-15"
         }
@@ -100,16 +100,16 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.745906,
+          "rating": 4.7458863,
           "minDownloads": 10000000,
-          "ratingCount": 258156,
+          "ratingCount": 258158,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101784,
+          "ratingCount": 101791,
           "ratingCountLabel": "10만개의 평가",
           "updatedOn": "2026-12-21"
         }
@@ -156,18 +156,18 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7566514,
+          "rating": 4.7565503,
           "minDownloads": 10000000,
-          "ratingCount": 287608,
+          "ratingCount": 287621,
           "updatedOn": "2026-12-18"
         },
         "iOS": {
           "title": "NS홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.7,
-          "ratingCount": 67479,
+          "ratingCount": 67502,
           "ratingCountLabel": "6.8만개의 평가",
-          "updatedOn": "2026-12-16"
+          "updatedOn": "2026-12-21"
         }
       }
     },
@@ -201,6 +201,30 @@
     }
   ],
   "reviews": [
+    {
+      "id": 258183748041120,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "정e",
+      "date": "2026-12-21",
+      "version": "9.3.57",
+      "content": "너무 맛있어서 재구매^^ 포장도 깔끔하고 좋습니다~",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 250633030690205,
+      "appId": 1,
+      "os": "Android",
+      "rating": 1,
+      "author": "시라소니(시라소니)",
+      "date": "2026-12-21",
+      "version": "9.3.57",
+      "content": "품절 재고부족인상황인데. 주문이 안되게해야지. 결제해놓고. 재고부족이라고 하니 많이 황당합니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
     {
       "id": 188943358509747,
       "appId": 3,
@@ -284666,7 +284690,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10390,
+      "count": 10392,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
