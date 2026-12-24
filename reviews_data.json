@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24 09:39:10 KST",
+  "updatedAt": "2026-12-24 14:42:03 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23758,
+  "totalCount": 23761,
   "apps": [
     {
       "id": 1,
@@ -16,18 +16,18 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7904673,
+          "rating": 4.7904553,
           "minDownloads": 10000000,
-          "ratingCount": 601424,
+          "ratingCount": 601453,
           "updatedOn": "2026-12-22"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 190939,
+          "ratingCount": 190968,
           "ratingCountLabel": "19만개의 평가",
-          "updatedOn": "2026-12-16"
+          "updatedOn": "2026-12-23"
         }
       }
     },
@@ -44,16 +44,16 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.799205,
+          "rating": 4.7992234,
           "minDownloads": 10000000,
-          "ratingCount": 341709,
+          "ratingCount": 341717,
           "updatedOn": "2026-12-23"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 88138,
+          "ratingCount": 88149,
           "ratingCountLabel": "8.8만개의 평가",
           "updatedOn": "2026-12-21"
         }
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.699234,
+          "rating": 4.6986966,
           "minDownloads": 10000000,
-          "ratingCount": 102368,
+          "ratingCount": 102393,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 21964,
+          "ratingCount": 21996,
           "ratingCountLabel": "2.2만개의 평가",
           "updatedOn": "2026-12-15"
         }
@@ -100,16 +100,16 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7464447,
+          "rating": 4.7464056,
           "minDownloads": 10000000,
-          "ratingCount": 258194,
+          "ratingCount": 258198,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101795,
+          "ratingCount": 101804,
           "ratingCountLabel": "10만개의 평가",
           "updatedOn": "2026-12-21"
         }
@@ -139,7 +139,7 @@
           "rating": 4.3,
           "ratingCount": 2669,
           "ratingCountLabel": "2.7천개의 평가",
-          "updatedOn": "2026-12-10"
+          "updatedOn": "2026-12-23"
         }
       }
     },
@@ -156,16 +156,16 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7573614,
+          "rating": 4.757601,
           "minDownloads": 10000000,
-          "ratingCount": 287753,
+          "ratingCount": 287759,
           "updatedOn": "2026-12-18"
         },
         "iOS": {
           "title": "NS홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.7,
-          "ratingCount": 67515,
+          "ratingCount": 67525,
           "ratingCountLabel": "6.8만개의 평가",
           "updatedOn": "2026-12-21"
         }
@@ -214,6 +214,30 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 223555474171644,
+      "appId": 3,
+      "os": "Android",
+      "rating": 1,
+      "author": "ji young seo",
+      "date": "2026-12-23",
+      "version": "7.1.9",
+      "content": "신규회원용 웰컴 쿠폰 받아봐야 할인가능한 상품은 100개 눌러서 5개 될까 말까함 뭐하러 이앱을 까시나요. 마케팅으로 신규고객 홧병만 나게 만드는 앱인데요. 5만이상에 만원 할인 7만이상에 2만할인 할인이 되지도 않고 찾으면 이렇게까지 내가 해야하나싶고 그저 자괴감 느낄뿐입니다 쓰지마십쇼",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 204039725524817,
+      "appId": 1,
+      "os": "Android",
+      "rating": 5,
+      "author": "이명순",
+      "date": "2026-12-23",
+      "version": "9.3.56",
+      "content": "계속 먹고있네요",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 82410453363315,
       "appId": 1,
       "os": "Android",
@@ -258,6 +282,18 @@
       "date": "2026-12-23",
       "version": "9.3.52",
       "content": "너무 맘에 들어요^",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 3767066503567,
+      "appId": 4,
+      "os": "Android",
+      "rating": 4,
+      "author": "안병근",
+      "date": "2026-12-23",
+      "version": "4.3.8",
+      "content": "색상 칫수 탁맛아 마음에 들어요",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -285302,7 +285338,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10417,
+      "count": 10418,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -285342,7 +285378,7 @@
     {
       "appId": 3,
       "os": "Android",
-      "count": 3433,
+      "count": 3434,
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2024-10-27",
       "backfillEnd": "cutoff",
@@ -285362,7 +285398,7 @@
     {
       "appId": 4,
       "os": "Android",
-      "count": 2739,
+      "count": 2740,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-04",
       "backfillEnd": "cutoff",
