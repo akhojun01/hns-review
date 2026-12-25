@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 14:45:22 KST",
+  "updatedAt": "2026-12-25 18:40:19 KST",
   "startDate": "2025-01-01",
   "totalCount": 23783,
   "apps": [
@@ -16,16 +16,16 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.7905083,
+          "rating": 4.7905293,
           "minDownloads": 10000000,
-          "ratingCount": 601577,
+          "ratingCount": 601594,
           "updatedOn": "2026-12-22"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 190996,
+          "ratingCount": 191000,
           "ratingCountLabel": "19만개의 평가",
           "updatedOn": "2026-12-23"
         }
@@ -44,16 +44,16 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.7990947,
+          "rating": 4.799028,
           "minDownloads": 10000000,
-          "ratingCount": 341752,
+          "ratingCount": 341765,
           "updatedOn": "2026-12-23"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 88154,
+          "ratingCount": 88156,
           "ratingCountLabel": "8.8만개의 평가",
           "updatedOn": "2026-12-21"
         }
@@ -72,9 +72,9 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.6995606,
+          "rating": 4.700252,
           "minDownloads": 10000000,
-          "ratingCount": 102517,
+          "ratingCount": 102538,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
@@ -100,9 +100,9 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7464967,
+          "rating": 4.746497,
           "minDownloads": 10000000,
-          "ratingCount": 258244,
+          "ratingCount": 258247,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
@@ -130,7 +130,7 @@
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
           "rating": 4.4557557,
           "minDownloads": 10000000,
-          "ratingCount": 95550,
+          "ratingCount": 95545,
           "updatedOn": "2026-12-22"
         },
         "iOS": {
@@ -156,9 +156,9 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.7577186,
+          "rating": 4.7575164,
           "minDownloads": 10000000,
-          "ratingCount": 287818,
+          "ratingCount": 287832,
           "updatedOn": "2026-12-18"
         },
         "iOS": {
