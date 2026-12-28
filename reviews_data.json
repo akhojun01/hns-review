@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-28 13:47:16 KST",
+  "updatedAt": "2026-12-28 22:54:11 KST",
   "startDate": "2025-01-01",
-  "totalCount": 23877,
+  "totalCount": 23886,
   "apps": [
     {
       "id": 1,
@@ -16,16 +16,16 @@
       "storeListings": {
         "Android": {
           "title": "GS SHOP",
-          "rating": 4.790433,
+          "rating": 4.790348,
           "minDownloads": 10000000,
-          "ratingCount": 602043,
+          "ratingCount": 602097,
           "updatedOn": "2026-12-22"
         },
         "iOS": {
           "title": "GS SHOP",
           "subtitle": "당신의 가장 좋은 선택을 만듭니다.",
           "rating": 4.8,
-          "ratingCount": 191087,
+          "ratingCount": 191097,
           "ratingCountLabel": "19만개의 평가",
           "updatedOn": "2026-12-23"
         }
@@ -44,16 +44,16 @@
       "storeListings": {
         "Android": {
           "title": "CJ온스타일",
-          "rating": 4.798973,
+          "rating": 4.798935,
           "minDownloads": 10000000,
-          "ratingCount": 341875,
+          "ratingCount": 341891,
           "updatedOn": "2026-12-23"
         },
         "iOS": {
           "title": "CJ온스타일",
           "subtitle": "취향공감 라이브쇼핑, CJ온스타일",
           "rating": 4.8,
-          "ratingCount": 88182,
+          "ratingCount": 88185,
           "ratingCountLabel": "8.8만개의 평가",
           "updatedOn": "2026-12-21"
         }
@@ -72,16 +72,16 @@
       "storeListings": {
         "Android": {
           "title": "현대홈쇼핑",
-          "rating": 4.7032404,
+          "rating": 4.703451,
           "minDownloads": 10000000,
-          "ratingCount": 102839,
+          "ratingCount": 102886,
           "updatedOn": "2026-12-10"
         },
         "iOS": {
           "title": "현대홈쇼핑",
           "subtitle": "당신의 모든 취향을 읽다. 현대Hmall",
           "rating": 4.5,
-          "ratingCount": 22112,
+          "ratingCount": 22117,
           "ratingCountLabel": "2.2만개의 평가",
           "updatedOn": "2026-12-15"
         }
@@ -100,16 +100,16 @@
       "storeListings": {
         "Android": {
           "title": "롯데홈쇼핑",
-          "rating": 4.7465024,
+          "rating": 4.746098,
           "minDownloads": 10000000,
-          "ratingCount": 258338,
+          "ratingCount": 258357,
           "updatedOn": "2026-12-14"
         },
         "iOS": {
           "title": "롯데홈쇼핑",
           "subtitle": "새로운 일상의 시작",
           "rating": 4.7,
-          "ratingCount": 101820,
+          "ratingCount": 101822,
           "ratingCountLabel": "10만개의 평가",
           "updatedOn": "2026-12-21"
         }
@@ -128,9 +128,9 @@
       "storeListings": {
         "Android": {
           "title": "홈앤쇼핑 - 깐깐함이 찾은 정답, 홈앤쇼핑",
-          "rating": 4.455911,
+          "rating": 4.4559865,
           "minDownloads": 10000000,
-          "ratingCount": 95534,
+          "ratingCount": 95521,
           "updatedOn": "2026-12-22"
         },
         "iOS": {
@@ -156,16 +156,16 @@
       "storeListings": {
         "Android": {
           "title": "NS홈쇼핑",
-          "rating": 4.758153,
+          "rating": 4.7583084,
           "minDownloads": 10000000,
-          "ratingCount": 288148,
+          "ratingCount": 288257,
           "updatedOn": "2026-12-18"
         },
         "iOS": {
           "title": "NS홈쇼핑",
           "subtitle": "쇼핑",
           "rating": 4.7,
-          "ratingCount": 67572,
+          "ratingCount": 67580,
           "ratingCountLabel": "6.8만개의 평가",
           "updatedOn": "2026-12-21"
         }
@@ -214,6 +214,30 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 227815208102817,
+      "appId": 3,
+      "os": "Android",
+      "rating": 1,
+      "author": "홍미순",
+      "date": "2026-12-27",
+      "version": "7.1.9",
+      "content": "달지않아서샀는데 이건 구수한맛도 없고 물타논거같음",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 222330575727396,
+      "appId": 3,
+      "os": "Android",
+      "rating": 5,
+      "author": "Google 사용자",
+      "date": "2026-12-27",
+      "version": "7.1.9",
+      "content": "커피도 맛있지만 크리스마스 분위기로 더욱 멋진 커피잔였고 그립감이 좋아서 따뜻한 커피를 감싸 쥐는데 더없이 좋아요^^",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 218478514770233,
       "appId": 1,
       "os": "Android",
@@ -222,6 +246,18 @@
       "date": "2026-12-27",
       "version": "9.3.62",
       "content": "나이가 들어가면서 눈밑꺼짐이 심해집니다. 믿고 구매해봅니다.효과가 있기를 기대하면서...",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 213748318037043,
+      "appId": 1,
+      "os": "Android",
+      "rating": 1,
+      "author": "Google 사용자",
+      "date": "2026-12-27",
+      "version": "9.3.57",
+      "content": "웰컴쿠폰 만원이 모든 상품에 적용되는 것처럼 오해를 하게 되어 있어서 아쉽네요",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -262,6 +298,30 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 172813276873053,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "이명순",
+      "date": "2026-12-27",
+      "version": "5.1.5",
+      "content": "홈쇼핑 구매용",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 150746617637873,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "조기석",
+      "date": "2026-12-27",
+      "version": "5.10.5",
+      "content": "감사합니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 149599044144447,
       "appId": 4,
       "os": "Android",
@@ -286,6 +346,18 @@
       "teamStatus": "미확인"
     },
     {
+      "id": 143743206318813,
+      "appId": 3,
+      "os": "Android",
+      "rating": 5,
+      "author": "김홍기",
+      "date": "2026-12-27",
+      "version": "7.1.9",
+      "content": "만족합니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
       "id": 140998492439882,
       "appId": 3,
       "os": "Android",
@@ -306,6 +378,30 @@
       "date": "2026-12-27",
       "version": "5.10.5",
       "content": "수납이 너무맘에들어요~ 공간활용짱",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 120029569198266,
+      "appId": 1,
+      "os": "Android",
+      "rating": 4,
+      "author": "성정숙",
+      "date": "2026-12-27",
+      "version": "9.3.57",
+      "content": "늘 써왔던 제품입니다 용량도 더많아지고 기분좋게 구매함니다",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 117845028990366,
+      "appId": 6,
+      "os": "Android",
+      "rating": 3,
+      "author": "신종식",
+      "date": "2026-12-27",
+      "version": "-",
+      "content": "좋습니다",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -342,6 +438,18 @@
       "date": "2026-12-27",
       "version": "9.3.62",
       "content": "설레이며기다려요~~~",
+      "devReply": "",
+      "teamStatus": "미확인"
+    },
+    {
+      "id": 9715012748669,
+      "appId": 6,
+      "os": "Android",
+      "rating": 5,
+      "author": "박중희",
+      "date": "2026-12-27",
+      "version": "5.10.5",
+      "content": "굿",
       "devReply": "",
       "teamStatus": "미확인"
     },
@@ -798,8 +906,8 @@
       "date": "2026-12-25",
       "version": "2.3.12",
       "content": "쇼핑하기편하고 만족스러워요",
-      "devReply": "",
-      "teamStatus": "미확인"
+      "devReply": "안녕하세요. 고객님 공영쇼핑 담당자입니다. 소중한 고객님의 의견이 힘이되어 더 나아가는 공영쇼핑이 되겠습니다. 앞으로도 많은 이용부탁드립니다. 감사합니다.",
+      "teamStatus": "답변완료"
     },
     {
       "id": 217399281577456,
@@ -286730,7 +286838,7 @@
     {
       "appId": 1,
       "os": "Android",
-      "count": 10471,
+      "count": 10473,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-30",
       "backfillEnd": "cutoff",
@@ -286770,7 +286878,7 @@
     {
       "appId": 3,
       "os": "Android",
-      "count": 3452,
+      "count": 3455,
       "earliestDate": "2025-01-04",
       "backfillOldestSeen": "2024-10-27",
       "backfillEnd": "cutoff",
@@ -286830,7 +286938,7 @@
     {
       "appId": 6,
       "os": "Android",
-      "count": 3347,
+      "count": 3351,
       "earliestDate": "2025-01-01",
       "backfillOldestSeen": "2024-12-02",
       "backfillEnd": "cutoff",
